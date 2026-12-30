@@ -33,6 +33,8 @@ involves paying for something (a SaaS plan, an API, cloud, a domain, a gadget, a
 YouTube video told you to buy), your agent first looks for the cheapest honest way to get the same
 result, and tells you in a few lines. Then it carries on with what you asked.
 
+Only looking for startup credits? [The list, with and without an investor](docs/startup-credits.md).
+
 You do not have to ask. That is the point: most overspending happens because nobody looked.
 
 <p align="center">
@@ -89,9 +91,10 @@ ladder, cheapest first, and stops when a rung gives a clear answer:
    already own or get in a bundle, a library card.
 2. **Pay less for the same thing.** The right plan and seat count, annual vs monthly, refurbished
    or open-box, a cheaper seller of the identical item, price history and timing.
-3. **Programs.** 94 startup, student, open-source and nonprofit programs and 40 AI and cloud price
+3. **Programs.** 101 startup, student, open-source and nonprofit programs and 40 AI and cloud price
    levers, each checked against its official page, plus 19 that closed or got worse (so the agent
-   stops recommending them).
+   stops recommending them). The startup part is also a page to read:
+   [Startup credits, with and without an investor](docs/startup-credits.md).
 4. **Codes and stacking.** Merchant codes first, community-confirmed codes second, aggregators
    labelled unverified; cashback portals, card-linked offers, discounted gift cards.
 5. **Ask.** Draft messages for sales discounts, renewals, retention offers and price adjustments.
