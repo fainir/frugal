@@ -67,6 +67,7 @@ Last reviewed: 2026-10-29.
 | JetBrains IDEs | Free for non-commercial use: WebStorm, Rider, RustRover, CLion, RubyMine; IntelliJ and PyCharm community or unified free tiers; VS Code | | Commercial work needs a paid license |
 | S3 storage with heavy downloads | Cloudflare R2 (no egress fees), Backblaze B2 | | Different API edge cases |
 | Twilio SMS | Email or push instead of SMS, WhatsApp or Telegram bots | Vonage, Plivo | SMS pricing varies by country |
+| Paid GitHub Actions runner minutes | Zipline free tier (12,000 vCPU-minutes a month, no card) | Zipline | Linux x86-64 jobs only; bigger runners use up the free minutes faster |
 
 ## AI subscriptions and APIs
 
